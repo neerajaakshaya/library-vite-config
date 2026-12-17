@@ -1,0 +1,314 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LibraFlow — Dashboard (Tablet)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ce7ef3a2f374cbb1===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'indigo-tint': '#E2DFFF',
+        'on-indigo-tint': '#1D00A5',
+        'navy-tint': '#D6E3FF',
+        'on-navy-tint': '#001B3D',
+        'light-primary': '#002046',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B365D',
+        'light-on-primary-container': '#D6E3FF',
+        'light-secondary': '#4B41E1',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#645EFB',
+        'light-on-secondary-container': '#FFFBFF',
+        'light-tertiary': '#321C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#4F2F00',
+        'light-on-tertiary-container': '#FFDDB9',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FD',
+        'light-on-background': '#1A1B1E',
+        'light-surface': '#FAF9FD',
+        'light-surface-dim': '#DAD9DD',
+        'light-surface-bright': '#FAF9FD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F7',
+        'light-surface-container': '#EFEDF1',
+        'light-surface-container-high': '#E9E7EB',
+        'light-surface-container-highest': '#E3E2E6',
+        'light-on-surface': '#1A1B1E',
+        'light-surface-variant': '#E0E2EC',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#2F3033',
+        'light-inverse-on-surface': '#F1F0F4',
+        'light-inverse-primary': '#AEC7F7',
+        'dark-primary': '#AEC7F7',
+        'dark-on-primary': '#143057',
+        'dark-primary-container': '#1B365D',
+        'dark-on-primary-container': '#D6E3FF',
+        'dark-secondary': '#C3C0FF',
+        'dark-on-secondary': '#1D00A5',
+        'dark-secondary-container': '#3626CE',
+        'dark-on-secondary-container': '#E2DFFF',
+        'dark-tertiary': '#F1BD81',
+        'dark-on-tertiary': '#472A00',
+        'dark-tertiary-container': '#4F2F00',
+        'dark-on-tertiary-container': '#FFDDB9',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#E3E2E6',
+        'dark-surface': '#121316',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#38393C',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1A1B1E',
+        'dark-surface-container': '#1E2022',
+        'dark-surface-container-high': '#292A2D',
+        'dark-surface-container-highest': '#343538',
+        'dark-on-surface': '#E3E2E6',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9099',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#E3E2E6',
+        'dark-inverse-on-surface': '#2F3033',
+        'dark-inverse-primary': '#465F88',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface">
+    <!-- Tablet Top Navigation Bar -->
+    <header class="h-16 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg flex items-center justify-between gap-gutter-md sticky top-0 z-20">
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" id="tablet-menu-btn" aria-label="Open navigation menu" class="inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+        </button>
+        <div class="flex items-center gap-gutter-xs">
+          <div class="w-7 h-7 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">local_library</span>
+          </div>
+          <span class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">LibraFlow</span>
+        </div>
+      </div>
+
+      <label class="relative flex items-center flex-1 max-w-xs">
+        <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+        <input type="search" placeholder="Search catalog..." aria-label="Search catalog" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low pl-10 pr-gutter-md py-gutter-xs font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-secondary focus-visible:ring-2 focus-visible:ring-light-secondary focus:outline-none">
+      </label>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" aria-label="Notifications" class="relative inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">notifications</span>
+          <span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-sm flex items-center justify-center tabular-nums" data-design-text-token="label-sm">3</span>
+        </button>
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCs7257ODeo79rnSv5q6khK3hF48D1mlLPSecjuVJ3paDW8TgQsFx9bXuTKuI9UZY-qlpT1-fHr_fiIEjA-SpcZXsaRR8mfFN_UZwi4UVWv1h0A6Om3pWMw7Ja-FUzscG9zf9uXUQbnsd3zF0vwOfeX7egb3j881is3HFvD2Xy1YOu67-12hKos-TAxY8F_b0_FHaAD6VymAJ0Wm9F0sIeSTqAXBJUDHDMR5WVd7NVXkfq1JOBf" alt="Elena Vance" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="c3769ff049914336===../../images/avatar_admin.jpg">
+      </div>
+    </header>
+
+    <!-- Tablet Horizontal Quick Nav Strip -->
+    <nav aria-label="Tablet sections" class="bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg py-gutter-xs flex items-center gap-gutter-xs overflow-x-auto">
+      <a href="#dashboard" class="px-gutter-md py-gutter-xs rounded bg-indigo-tint text-on-indigo-tint font-label text-label-md whitespace-nowrap" data-design-text-token="label-md">Dashboard</a>
+      <a href="#books" class="px-gutter-md py-gutter-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md whitespace-nowrap" data-design-text-token="label-md">Books</a>
+      <a href="#members" class="px-gutter-md py-gutter-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md whitespace-nowrap" data-design-text-token="label-md">Members</a>
+      <a href="#borrowings" class="px-gutter-md py-gutter-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md whitespace-nowrap" data-design-text-token="label-md">Borrowings (12)</a>
+      <a href="#returns" class="px-gutter-md py-gutter-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md whitespace-nowrap" data-design-text-token="label-md">Returns</a>
+      <a href="#categories" class="px-gutter-md py-gutter-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md whitespace-nowrap" data-design-text-token="label-md">Categories</a>
+      <a href="#settings" class="px-gutter-md py-gutter-xs rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md whitespace-nowrap" data-design-text-token="label-md">Settings</a>
+    </nav>
+
+    <main class="p-gutter-lg flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Library Overview</h1>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Circulation snapshot · Dec 17, 2026</p>
+        </div>
+        <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+          <span data-design-text-token="label-lg">Add Book</span>
+        </button>
+      </div>
+
+      <!-- 2x2 Tablet KPI Grid -->
+      <section class="grid grid-cols-2 gap-gutter-md">
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Total Books</span>
+            <span class="font-label text-label-sm text-on-success-container bg-success-container px-gutter-xs rounded-full tabular-nums" data-design-text-token="label-sm">+3.2%</span>
+          </div>
+          <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">24,892</p>
+        </article>
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Active Members</span>
+            <span class="font-label text-label-sm text-on-success-container bg-success-container px-gutter-xs rounded-full tabular-nums" data-design-text-token="label-sm">+128</span>
+          </div>
+          <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">3,418</p>
+        </article>
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Books Borrowed</span>
+            <span class="font-label text-label-sm text-on-indigo-tint bg-indigo-tint px-gutter-xs rounded-full tabular-nums" data-design-text-token="label-sm">84%</span>
+          </div>
+          <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">1,246</p>
+        </article>
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Overdue Books</span>
+            <span class="font-label text-label-sm text-light-on-error-container bg-light-error-container px-gutter-xs rounded-full tabular-nums" data-design-text-token="label-sm">14 urgent</span>
+          </div>
+          <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">37</p>
+        </article>
+      </section>
+
+      <!-- Monthly Borrowing Trends -->
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Monthly Borrowing Trends</h2>
+          <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Last 6 Months</span>
+        </header>
+        <div class="grid grid-cols-6 gap-gutter-sm items-end h-40 border-b border-light-outline-variant pb-gutter-xs">
+          <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+            <div class="w-5 rounded-t bg-light-secondary" style="height: 62%;"></div>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Jul</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+            <div class="w-5 rounded-t bg-light-secondary" style="height: 70%;"></div>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Aug</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+            <div class="w-5 rounded-t bg-light-secondary" style="height: 86%;"></div>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Sep</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+            <div class="w-5 rounded-t bg-light-secondary" style="height: 92%;"></div>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Oct</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+            <div class="w-5 rounded-t bg-light-secondary" style="height: 78%;"></div>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Nov</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+            <div class="w-5 rounded-t bg-light-primary" style="height: 84%;"></div>
+            <span class="font-label text-label-sm text-light-primary font-semibold" data-design-text-token="label-sm">Dec</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Recent Borrowing Activity -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+        <div class="px-gutter-md py-gutter-sm border-b border-light-outline-variant flex items-center justify-between">
+          <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Recent Borrowing Activity</h2>
+          <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">View all</span>
+        </div>
+        <table class="w-full text-left border-collapse">
+          <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+            <tr>
+              <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Member</span></th>
+              <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Book Title</span></th>
+              <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Due</span></th>
+              <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Status</span></th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-light-surface-container-high">
+            <tr>
+              <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">Clara Henderson</span></td>
+              <td class="px-gutter-md py-gutter-sm font-body text-body-sm text-light-on-surface-variant"><span data-design-text-token="body-sm">Designing Data-Intensive Apps</span></td>
+              <td class="px-gutter-md py-gutter-sm font-body text-body-sm text-light-on-surface-variant tabular-nums"><span data-design-text-token="body-sm">Dec 24</span></td>
+              <td class="px-gutter-md py-gutter-sm"><span class="inline-flex px-gutter-sm py-gutter-xs rounded-full bg-indigo-tint text-on-indigo-tint font-label text-label-sm" data-design-text-token="label-sm">Active</span></td>
+            </tr>
+            <tr>
+              <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">Dr. Arthur Pendelton</span></td>
+              <td class="px-gutter-md py-gutter-sm font-body text-body-sm text-light-on-surface-variant"><span data-design-text-token="body-sm">Architecture of Complexity</span></td>
+              <td class="px-gutter-md py-gutter-sm font-body text-body-sm text-light-on-surface-variant tabular-nums"><span data-design-text-token="body-sm">Dec 12</span></td>
+              <td class="px-gutter-md py-gutter-sm"><span class="inline-flex px-gutter-sm py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm" data-design-text-token="label-sm">Overdue</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+
+
+</body></html>

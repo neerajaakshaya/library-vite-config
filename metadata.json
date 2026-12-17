@@ -1,0 +1,6 @@
+{
+  "name": "LibraFlow",
+  "description": "Library circulation dashboard, book catalog, member directory, and loan management console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
